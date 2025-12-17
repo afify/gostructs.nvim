@@ -27,6 +27,11 @@ return {
       return diagnostics
     end
 
+    -- Handle empty arrays (vim.json returns userdata for empty arrays)
+    if type(decoded.diagnostics) ~= "table" or vim.tbl_isempty(decoded.diagnostics) then
+      return diagnostics
+    end
+
     for _, diag in ipairs(decoded.diagnostics) do
       local file = diag.location and diag.location.file or ""
       if vim.fn.fnamemodify(file, ":p") == abs_bufname then
