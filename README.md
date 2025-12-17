@@ -1,14 +1,14 @@
 # gostructs.nvim
 
-Neovim plugin for [gostructs](https://github.com/afify/gostructs) - detect unused and duplicate structs in Go code.
+Neovim plugin for [gostructs](https://github.com/gostructs/gostructs) - detect unused and duplicate structs in Go code.
 
 ## Requirements
 
 - Neovim >= 0.10
-- [gostructs](https://github.com/afify/gostructs) installed
+- [gostructs](https://github.com/gostructs/gostructs) installed
 
 ```bash
-go install github.com/afify/gostructs@latest
+go install github.com/gostructs/gostructs@latest
 ```
 
 ## Installation
@@ -17,7 +17,7 @@ go install github.com/afify/gostructs@latest
 
 ```lua
 {
-  "afify/gostructs.nvim",
+  "gostructs/gostructs.nvim",
   ft = "go",
   opts = {},
 }
@@ -26,7 +26,7 @@ go install github.com/afify/gostructs@latest
 ### vim-plug
 
 ```vim
-Plug 'afify/gostructs.nvim'
+Plug 'gostructs/gostructs.nvim'
 ```
 
 Then in your config:

@@ -1,6 +1,6 @@
 -- gostructs.nvim - Neovim integration for gostructs
 -- Detect unused and duplicate structs in Go code
--- https://github.com/afify/gostructs
+-- https://github.com/gostructs/gostructs
 
 local M = {}
 
